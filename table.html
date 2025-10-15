@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table Version</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: white;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .header-row td {
+      background-color: #000;
+      color: #fff;
+      padding: 25px;
+    }
+
+    .header-row h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .header-row p {
+      margin: 10px 0 0;
+    }
+
+    .gray-background {
+      background-color: #e0e0e0;
+    }
+
+    .columns-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .columns-row td {
+      padding: 15px;
+      vertical-align: top;
+    }
+
+    .col-left {
+      background-color: #f8c8c8;
+    }
+
+    .col-center {
+      background-color: #d1ffd1;
+    }
+
+    .col-right {
+      background-color: #d5d6ff;
+    }
+
+    .columns-row h2 {
+      margin-top: 0;
+    }
+
+    .extra-space {
+      height: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <tr class="header-row">
+      <td colspan="3">
+        <h1>Introduction</h1>
+        <p>These are just some words to fill a div element, so that it's layout becomes real and not abstract anymore</p>
+      </td>
+    </tr>
+  </table>
+  <table class="gray-background">
+    <tr>
+      <td>
+        <table class="columns-table">
+          <tr class="columns-row">
+            <td class="col-left">
+              <h2>Left column</h2>
+              <p>These are just some words to fill a div element, so that it's layout becomes real and not abstract anymore.</p>
+            </td>
+            <td class="col-center">
+              <h2>Center column</h2>
+              <p>These are just some words to fill a div element, so that it's layout becomes real and not abstract anymore..</p>
+            </td>
+            <td class="col-right">
+              <h2>Right column</h2>
+              <p>These are just some words to fill a div element, so that it's layout becomes real and not abstract anymore.</p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td class="extra-space"></td>
+    </tr>
+  </table>
+
+</body>
+</html>

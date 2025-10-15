@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Div version</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      background-color: #000;
+      color: #fff;
+      padding: 25px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+
+    .header p {
+      margin: 10px 0 0;
+    }
+
+    .columns-container {
+      display: flex;
+      background-color: #e0e0e0;
+      padding: 0 0 20px 0;
+      gap: 5px
+    }
+
+    .column {
+      flex: 1;
+      padding: 15px;
+    }
+
+    .col-left {
+      background-color: #f8c8c8;
+    }
+
+    .col-center {
+      background-color: #d1ffd1;
+    }
+
+    .col-right {
+      background-color: #d5d6ff;
+    }
+
+    .column h2 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Introduction</h1>
+    <p>These are just some words to fill a div element, so that it's layout becomes real and not abstract anymore</p>
+  </div>
+
+  <div class="columns-container">
+    <div class="column col-left">
+      <h2>Left column</h2>
+      <p>These are just some words to fill a div element, so that it's layout becomes real and not abstract anymore.</p>
+    </div>
+    <div class="column col-center">
+      <h2>Center column</h2>
+      <p>These are just some words to fill a div element, so that it's layout becomes real and not abstract anymore..</p>
+    </div>
+    <div class="column col-right">
+      <h2>Right column</h2>
+      <p>These are just some words to fill a div element, so that it's layout becomes real and not abstract anymore.</p>
+    </div>
+  </div>
+
+</body>
+</html>
